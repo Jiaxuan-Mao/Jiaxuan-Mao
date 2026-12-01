@@ -1,6 +1,6 @@
 # Jiaxuan Mao
 
-I'm a student exploring data science and machine learning through projects that bring together ideas from different fields. I'm especially interested in using data to understand real-world questions and make complex ideas easier to explore.
+I am a Data Science undergraduate at Duke Kunshan University with interests in machine learning, statistical modeling, and interactive visualization. I particularly enjoy exploring how data science and machine learning can be applied across different disciplines to address real-world problems.
 
 ## Selected projects
 
