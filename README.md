@@ -1,6 +1,6 @@
 # Jiaxuan Mao
 
-I am interested in data science, machine learning, and interactive visualization. I enjoy turning complex datasets into analyses and tools that people can explore.
+I'm a student exploring data science and machine learning through projects that bring together ideas from different fields. I'm especially interested in using data to understand real-world questions and make complex ideas easier to explore.
 
 ## Selected projects
 
